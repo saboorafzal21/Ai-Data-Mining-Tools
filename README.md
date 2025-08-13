@@ -1,4 +1,3 @@
-AI-Powered Threat Intelligence & Lead Mining Pipeline
 Overview
 This project is a fully automated Threat Intelligence & AI-Driven Data Mining system designed to scrape, process, enrich, and visualize business lead data from public sources. It simulates a real-world workflow used by cybersecurity teams, B2B intelligence analysts, and digital forensics experts to identify, categorize, and evaluate potential targets or partners.
 The pipeline integrates:
